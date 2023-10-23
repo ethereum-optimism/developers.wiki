@@ -1,6 +1,6 @@
 # TechNERD program
 
-The TechNERD program started during Season 4 of Optimism Governance with the intent to further technical decentralization. You can view the original governance proposal [here](https://gov.optimism.io/t/final-technerd-program/6087).
+The TechNERD program started during Season 4 of Optimism Governance with the intent to further technical decentralization. They're Technical support specialists assisting developers building on the OP Stack. You can view the original governance proposal [here](https://gov.optimism.io/t/final-technerd-program/6087).
 
 ## Training (todo)
 
