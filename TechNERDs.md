@@ -34,6 +34,17 @@ If it turns out to not be a duplicate, re-open the discussion thread.
 
 ### Recategorizing questions
 
+If a user asks a question in an incorrect or the `Miscellaneous` category, we can help them by recategorizing and relabeling it. The following category descriptions will help you understand the purpose of each category and where everything belongs.
+
+| Category| Label | Description |
+|---------|-------|-------------|
+|[Core Protocol](https://github.com/ethereum-optimism/developers/discussions/categories/core-protocol)| `core-protocol` |Questions relating to the core protocol and how the OP Stack works. |
+|[Deploying the OP Stack](https://github.com/ethereum-optimism/developers/discussions/categories/deploying-the-op-stack)|`op-stack-deployment`|Questions relating to deploying your own OP Stack.|
+|[Developing on an OP Chain/OP Stack Chain](https://github.com/ethereum-optimism/developers/discussions/categories/developing-on-an-op-chain-op-stack-chain?discussions_q=is%3Aopen+label%3Aop-stack-deployment+category%3A%22Developing+on+an+OP+Chain+%2F+OP+Stack+Chain%22)|`app-development`||Questions relating to developing on the OP Stack.|
+|[Node Operators](https://github.com/ethereum-optimism/developers/discussions/categories/node-operators)|`node-operator`|Questions relating to running a rollup node on OP Mainnet/Testnet.|
+|[Miscellaneous](https://github.com/ethereum-optimism/developers/discussions/categories/miscellaneous?discussions_q=label%3Anode-operator+category%3AMiscellaneous)|`miscellaneous`|Uncategorized developer questions, we'll figure it out together.|
+ 
+
 ### Closing off topic questions
 
 ## Metrics tracking (todo)
